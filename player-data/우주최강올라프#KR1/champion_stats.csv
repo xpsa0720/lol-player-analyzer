@@ -1,0 +1,5 @@
+﻿champion,games,wins,winRate,totalKills,totalDeaths,totalAssists,avgKills,avgDeaths,avgAssists,kda,avgDamage,avgGold,avgCS
+Olaf,3,3,100.0,21,11,11,7.0,3.67,3.67,2.91,18659.0,10829.0,171.7
+Urgot,3,2,66.67,20,10,17,6.67,3.33,5.67,3.7,20159.0,12753.0,215.3
+Sett,3,2,66.67,8,10,15,2.67,3.33,5.0,2.3,17317.0,8656.0,163.7
+Sion,1,0,0.0,0,4,1,0.0,4.0,1.0,0.25,8353.0,4414.0,93.0

@@ -1,0 +1,26 @@
+{
+  "player_name": "언럭키 맨션#KR1",
+  "total_games_analyzed": 1,
+  "total_kills": 1,
+  "total_wins": 1,
+  "overall_win_rate": 100.0,
+  "champion_statistics": [
+    {
+      "champion": "Ornn",
+      "games_played": 1,
+      "total_kills": 1,
+      "total_deaths": 3,
+      "total_assists": 2,
+      "avg_kills_per_game": 1.0,
+      "avg_deaths_per_game": 3.0,
+      "avg_assists_per_game": 2.0,
+      "kda": 1.0,
+      "wins": 1,
+      "win_rate": 100.0,
+      "kill_percentage": 100.0,
+      "avg_damage_to_champions": 7666.0,
+      "avg_gold_earned": 5029.0,
+      "avg_cs": 97.0
+    }
+  ]
+}

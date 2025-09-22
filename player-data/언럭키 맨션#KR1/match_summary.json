@@ -1,0 +1,118 @@
+{
+  "player": "언럭키 맨션#KR1",
+  "summary": {
+    "totalGames": 5,
+    "wins": 2,
+    "losses": 3,
+    "winRate": 40.0,
+    "averageStats": {
+      "kills": 5.0,
+      "deaths": 5.8,
+      "assists": 3.0,
+      "kda": 1.38,
+      "damage": 20493.0,
+      "gold": 8968.0,
+      "cs": 139.6
+    }
+  },
+  "championStats": {
+    "DrMundo": {
+      "games": 1,
+      "wins": 1
+    },
+    "Mordekaiser": {
+      "games": 1,
+      "wins": 0
+    },
+    "Olaf": {
+      "games": 1,
+      "wins": 0
+    },
+    "Gnar": {
+      "games": 1,
+      "wins": 0
+    },
+    "Fiora": {
+      "games": 1,
+      "wins": 1
+    }
+  },
+  "positionStats": {
+    "TOP": {
+      "games": 5,
+      "wins": 2
+    }
+  },
+  "matches": [
+    {
+      "matchId": "KR_7819847658",
+      "gameCreation": 1758456845124,
+      "gameDuration": 104,
+      "champion": "DrMundo",
+      "position": "TOP",
+      "win": true,
+      "kills": 0,
+      "deaths": 0,
+      "assists": 0,
+      "totalDamageDealtToChampions": 0,
+      "goldEarned": 508,
+      "totalMinionsKilled": 0
+    },
+    {
+      "matchId": "KR_7819778042",
+      "gameCreation": 1758454620697,
+      "gameDuration": 1690,
+      "champion": "Mordekaiser",
+      "position": "TOP",
+      "win": false,
+      "kills": 8,
+      "deaths": 10,
+      "assists": 7,
+      "totalDamageDealtToChampions": 27266,
+      "goldEarned": 10995,
+      "totalMinionsKilled": 139
+    },
+    {
+      "matchId": "KR_7819736204",
+      "gameCreation": 1758453289093,
+      "gameDuration": 939,
+      "champion": "Olaf",
+      "position": "TOP",
+      "win": false,
+      "kills": 4,
+      "deaths": 2,
+      "assists": 0,
+      "totalDamageDealtToChampions": 10419,
+      "goldEarned": 6337,
+      "totalMinionsKilled": 127
+    },
+    {
+      "matchId": "KR_7819132494",
+      "gameCreation": 1758429072196,
+      "gameDuration": 2513,
+      "champion": "Gnar",
+      "position": "TOP",
+      "win": false,
+      "kills": 8,
+      "deaths": 11,
+      "assists": 7,
+      "totalDamageDealtToChampions": 35954,
+      "goldEarned": 15894,
+      "totalMinionsKilled": 224
+    },
+    {
+      "matchId": "KR_7818102005",
+      "gameCreation": 1758369711223,
+      "gameDuration": 1582,
+      "champion": "Fiora",
+      "position": "TOP",
+      "win": true,
+      "kills": 5,
+      "deaths": 6,
+      "assists": 1,
+      "totalDamageDealtToChampions": 28824,
+      "goldEarned": 11105,
+      "totalMinionsKilled": 208
+    }
+  ]
+}

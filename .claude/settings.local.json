@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(mkdir:*)",
+      "Bash(move match_data.json \"player-data\\언럭키 맨션#KR1\")",
+      "Bash(mv:*)",
+      "Bash(tree:*)",
+      "Bash(gh:*)",
+      "Bash(where gh)",
+      "Bash(powershell:*)",
+      "Bash(echo $PATH)",
+      "Read(//c/Program Files/GitHub CLI/**)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" --version)",
+      "Bash(\"/c/Program Files/GitHub CLI/gh.exe\" auth status)",
+      "Bash(env)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
